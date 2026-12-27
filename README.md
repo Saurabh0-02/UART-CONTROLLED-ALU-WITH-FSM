@@ -1,4 +1,4 @@
-# UART-Controlled 8-bit ALU
+# UART-Controlled 8-bit ALU with FSM Controller
 
 A Verilog RTL project integrating a UART receiver, command FSM, 8-bit combinational ALU and UART transmitter. The integrated design was verified by simulation and synthesized in AMD Vivado.
 
