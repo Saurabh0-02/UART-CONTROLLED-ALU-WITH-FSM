@@ -80,3 +80,14 @@ The self-checking end-to-end testbench sends serial command frames and independe
 - `UART_RX_TB` – UART receiver testbench
 - `UART_TX_TB` – UART transmitter testbench
 - `UART_ALU_TOP_TB` – End-to-end UART verification for all six ALU operations
+
+## Simulation and Synthesis Results
+
+### Integrated RTL Schematic
+![UART ALU Integrated Schematic](./UART_ALU_INTEGRATED_SCHEMATIC.png)
+
+### End-to-End UART Test
+![End-to-End UART Test](./UART_ALU_end_to_end_pass.png)
+
+### All Six Operations Passed
+![All Six Operations Passed](./UART_ALU_all_operations_pass.png)
