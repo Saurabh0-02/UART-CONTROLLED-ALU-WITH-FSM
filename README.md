@@ -63,3 +63,20 @@ The self-checking end-to-end testbench sends serial command frames and independe
 - The full integrated `UART_ALU_TOP` synthesized successfully.
 - These tests cover one vector per operation; they are not exhaustive.
 - Physical FPGA board validation has not been performed.
+
+## Files
+### Design Sources
+- `ALU.v` – 8-bit arithmetic and logic unit
+- `FSM.v` – FSM based controlled logic
+- `ALU_FSM_TOP.v` – ALU and FSM integration
+- `UART_RX.v` – UART receiver
+- `UART_TX.v` – UART transmitter
+- `UART_ALU_TOP.v` – Complete integrated design
+
+### Simulation Sources
+- `ALU_TB` – ALU testbench
+- `FSM_TB` – FSM testbench
+- `ALU_FSM_TOP_TB` – ALU and FSM integration testbench
+- `UART_RX_TB` – UART receiver testbench
+- `UART_TX_TB` – UART transmitter testbench
+- `UART_ALU_TOP_TB` – End-to-end UART verification for all six ALU operations
